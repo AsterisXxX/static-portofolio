@@ -23,10 +23,10 @@ document.addEventListener("DOMContentLoaded", () => {
   // Set tema awal
   if (prefersDark.matches) {
     document.body.classList.add("dark-mode");
-    toggleBtn.textContent = "☀️";
+    toggleBtn.textContent = "\u{2600}";
   } else {
     document.body.classList.add("bright-mode");
-    toggleBtn.textContent = "🌙";
+    toggleBtn.textContent = "\u{1F319}";
   }
 
   // Tombol toggle tema
@@ -34,8 +34,8 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.toggle("dark-mode");
     document.body.classList.toggle("bright-mode");
     toggleBtn.textContent = document.body.classList.contains("dark-mode")
-      ? "☀️"
-      : "🌙";
+      ? "\u{2600}"
+      : "\u{1F319}";
   });
 });
 
